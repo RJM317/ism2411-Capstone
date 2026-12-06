@@ -52,45 +52,47 @@ print(df["Unit Price"].str.contains("-", na=False).sum())
 
 # Module 14 - Capstone (Data Cleaning)
 
-# Standardize column names
+# Standardize column names - just so that they are easier to reference in my code.
 df.columns = df.columns.str.lower().str.replace(" ", "_")
 
-# Remove rows missing order_date
+# Remove rows missing order_date - sales trends cant be analyzed without knowing when the transaction actually occurred.
 df = df.dropna(subset=["order_date"])
 
-# Convert order_date to datetime
+# Convert order_date to datetime - done so that dates can be analyzed.
 df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
 
-# Remove rows where date conversion failed
+# Remove rows where date conversion failed - invalid dates arent able to be used in my time-based analysis.
 df = df.dropna(subset=["order_date"])
 
-# Clean unit_price
+# Clean unit_price - remove the dollar signs and commas so unit_price can be converted into a number.
 df["unit_price"] = df["unit_price"].str.replace("$", "", regex=False)
 df["unit_price"] = df["unit_price"].str.replace(",", "", regex=False)
+
+# Convert unit_price to numeric for my revenue calculations.
 df["unit_price"] = pd.to_numeric(df["unit_price"], errors="coerce")
 
-# Save returns for Question 4
+# Save returns for Question 4 - one of my business questions focuses on product returns
 returns_df = df[df["unit_price"] < 0].copy()
 
-# Remove returns from the main sales dataset
+# Remove returns from the main sales dataset - done so my revenue analysis reflects completed sales and not refunded transactions.
 df = df[df["unit_price"] >= 0]
 
-# Remove impossible quantity values
+# Remove impossible quantity values - 9999 is most certainly a data-entry error which would mess up sales analysis.
 df = df[df["quantity_sold"] != 9999]
 
-# Fill missing quantities with median
+# Fill missing quantities with median - done because only a small part of records are missing and the median is resistent to extreme values.
 df["quantity_sold"] = df["quantity_sold"].fillna(df["quantity_sold"].median())
 
-# Clean category names
+# Clean category names - remove the extra spaces and standardize the capitalization to make sure the categories are grouped correctly.
 df["product_category"] = df["product_category"].str.strip().str.title()
 
-# Fix misspellings
+# Fix misspellings - fix the known misspellings I found during the inspection stage in module 13.
 df["product_category"] = df["product_category"].replace({
     "Electronix": "Electronics",
     "Furnitu Re": "Furniture"
 })
 
-# Remove duplicates
+# Remove duplicates - so that transactions are not counted more than once, preventing inaccurate sales info.
 df = df.drop_duplicates()
 
 # Save cleaned data
