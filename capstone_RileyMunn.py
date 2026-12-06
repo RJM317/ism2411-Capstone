@@ -99,3 +99,5 @@ df.to_csv("data/clean_data.csv", index=False)
 print("Cleaning complete.")
 print(df.shape)
 print(df.isnull().sum())
+
+df["revenue"] = df["unit_price"] * df["quantity_sold"]
