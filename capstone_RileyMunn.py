@@ -1,6 +1,9 @@
 # Module 13 - Capstone (Inspection)
 
 import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
 df = pd.read_csv("data/capstone_retail (1).csv")
 print(df.shape)
 print(df.head())
