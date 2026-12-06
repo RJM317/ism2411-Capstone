@@ -1,4 +1,4 @@
-# Module 13 - Capstone
+# Module 13 - Capstone (Inspection)
 
 import pandas as pd
 df = pd.read_csv("data/capstone_retail (1).csv")
@@ -47,3 +47,46 @@ print(df["Unit Price"].str.contains("-", na=False).sum())
 
 #  11. Dataset contains 40 duplicate rows
 
+# Module 14 - Capstone (Data Cleaning)
+
+# Standardize column names
+df.columns = df.columns.str.lower().str.replace(" ", "_")
+
+# Remove rows missing order_date
+df = df.dropna(subset=["order_date"])
+
+# Convert order_date to datetime
+df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
+
+# Remove rows where date conversion failed
+df = df.dropna(subset=["order_date"])
+
+# Clean unit_price
+df["unit_price"] = df["unit_price"].str.replace("$", "", regex=False)
+df["unit_price"] = df["unit_price"].str.replace(",", "", regex=False)
+df["unit_price"] = pd.to_numeric(df["unit_price"], errors="coerce")
+
+# Remove impossible quantity values
+df = df[df["quantity_sold"] != 9999]
+
+# Fill missing quantities with median
+df["quantity_sold"] = df["quantity_sold"].fillna(df["quantity_sold"].median())
+
+# Clean category names
+df["product_category"] = df["product_category"].str.strip().str.title()
+
+# Fix misspellings
+df["product_category"] = df["product_category"].replace({
+    "Electronix": "Electronics",
+    "Furnitu Re": "Furniture"
+})
+
+# Remove duplicates
+df = df.drop_duplicates()
+
+# Save cleaned data
+df.to_csv("data/clean_data.csv", index=False)
+
+print("Cleaning complete.")
+print(df.shape)
+print(df.isnull().sum())
