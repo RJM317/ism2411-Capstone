@@ -112,3 +112,25 @@ print("\nDescriptive stats (clean):")
 print(df.describe())
 print("\nRevenue by region:")
 print(df.groupby("region")["revenue"].sum().sort_values(ascending=False))
+
+# Business Question 1
+# Are there times of the year when sales are noticeably higher or lower? If so, which season generates the most revenue?
+# Analysis code:
+monthly_revenue = df.groupby("month")["revenue"].sum()
+print("\nMonthly Revenue:")
+print(monthly_revenue)
+
+# Chart code:
+plt.figure(figsize=(10, 5))
+monthly_revenue.plot(kind="bar")
+plt.title("Revenue by Month")
+plt.xlabel("Month")
+plt.ylabel("Revenue ($)")
+plt.tight_layout()
+plt.savefig(
+    "charts/revenue_by_month.png",
+    dpi=150,
+    bbox_inches="tight"
+)
+
+plt.show()
