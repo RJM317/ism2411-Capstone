@@ -43,7 +43,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-05,Electronics,North,62.0,1.0,Consumer
 2025-01-05,Clothing,West,50.0,10.0,Corporate
 2025-01-05,Sporting Goods,,75.0,2.0,Home Office
-2025-01-05,Appliances,North,-106.99,2.0,Corporate
 2025-01-06,Furniture,East,171.0,1.0,Home Office
 2025-01-06,Clothing,South,38.99,1.0,Consumer
 2025-01-06,Toys,West,14.99,1.0,Corporate
@@ -75,7 +74,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-08,Electronics,South,270.99,3.0,Home Office
 2025-01-08,Electronics,South,902.0,1.0,Corporate
 2025-01-08,Sporting Goods,East,19.99,1.0,Consumer
-2025-01-09,Clothing,West,-13.99,1.0,Consumer
 2025-01-09,Clothing,North,45.99,1.0,Consumer
 2025-01-09,Clothing,South,11.99,1.0,Consumer
 2025-01-09,Office Supplies,West,23.99,5.0,Consumer
@@ -88,7 +86,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-09,Sporting Goods,South,99.0,1.0,Consumer
 2025-01-09,Furniture,South,83.99,1.0,Consumer
 2025-01-10,Home Decor,South,84.99,2.0,Corporate
-2025-01-10,Sporting Goods,West,-18.0,1.0,Consumer
 2025-01-10,Toys,North,55.99,1.0,Consumer
 2025-01-10,Appliances,South,185.99,1.0,Corporate
 2025-01-10,Electronics,South,67.99,1.0,Consumer
@@ -100,7 +97,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-11,Clothing,South,20.99,2.0,Consumer
 2025-01-11,Clothing,North,49.0,3.0,Home Office
 2025-01-11,Appliances,North,348.99,1.0,Consumer
-2025-01-11,Furniture,West,-129.99,1.0,Home Office
 2025-01-11,Home Decor,East,166.99,2.0,Corporate
 2025-01-11,Furniture,North,80.99,2.0,Corporate
 2025-01-11,Appliances,South,253.0,1.0,Home Office
@@ -135,7 +131,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-14,Electronics,West,68.0,2.0,Consumer
 2025-01-14,Home Decor,North,19.99,4.0,Home Office
 2025-01-15,Appliances,South,557.99,1.0,Home Office
-2025-01-15,Furniture,East,-81.0,2.0,Home Office
 2025-01-15,Electronics,North,82.99,1.0,Corporate
 2025-01-15,Electronics,North,550.0,2.0,Consumer
 2025-01-15,Toys,East,10.99,2.0,Corporate
@@ -167,14 +162,12 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-18,Clothing,North,13.99,2.0,Home Office
 2025-01-18,Sporting Goods,North,394.99,2.0,Consumer
 2025-01-18,Toys,East,9.99,4.0,Consumer
-2025-01-18,Furniture,South,-237.99,2.0,Corporate
 2025-01-18,Home Decor,West,15.99,1.0,Home Office
 2025-01-18,Appliances,West,71.99,2.0,Corporate
 2025-01-18,Home Decor,South,22.99,1.0,Consumer
 2025-01-18,Clothing,North,14.99,4.0,Consumer
 2025-01-18,Office Supplies,West,2.99,8.0,Consumer
 2025-01-18,Sporting Goods,,385.99,1.0,Consumer
-2025-01-18,Toys,West,-9.99,2.0,Home Office
 2025-01-18,Furniture,South,1057.99,6.0,Corporate
 2025-01-18,Sporting Goods,West,17.99,2.0,Consumer
 2025-01-18,Electronics,East,495.0,3.0,Consumer
@@ -182,7 +175,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-18,Appliances,East,508.99,2.0,Consumer
 2025-01-19,Electronics,,129.0,1.0,Home Office
 2025-01-19,Sporting Goods,West,161.0,1.0,Corporate
-2025-01-19,Office Supplies,West,-11.99,2.0,Consumer
 2025-01-19,Electronics,North,356.99,2.0,Consumer
 2025-01-19,Furniture,North,589.99,2.0,Consumer
 2025-01-19,Furniture,South,128.0,3.0,Consumer
@@ -255,7 +247,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-25,Clothing,East,53.99,3.0,Consumer
 2025-01-25,Clothing,West,35.99,1.0,Home Office
 2025-01-25,Clothing,South,20.99,3.0,Corporate
-2025-01-25,Furniture,South,-92.99,1.0,Consumer
 2025-01-25,Office Supplies,North,2.99,3.0,Consumer
 2025-01-25,Appliances,North,75.0,1.0,Consumer
 2025-01-26,Clothing,East,47.0,2.0,Consumer
@@ -298,7 +289,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-01-29,Appliances,West,68.99,2.0,Corporate
 2025-01-29,Clothing,East,106.99,1.0,Consumer
 2025-01-29,Clothing,West,33.99,1.0,Corporate
-2025-01-30,Appliances,South,-41.99,1.0,Corporate
 2025-01-30,Home Decor,West,102.0,3.0,Consumer
 2025-01-30,Clothing,South,17.99,2.0,Corporate
 2025-01-30,Electronics,East,1156.99,2.0,Consumer
@@ -362,7 +352,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-02-04,Electronics,South,65.99,2.0,Corporate
 2025-02-04,Home Decor,South,112.99,2.0,Corporate
 2025-02-04,Office Supplies,South,35.0,11.0,Consumer
-2025-02-04,Furniture,East,-84.99,1.0,Home Office
 2025-02-04,Sporting Goods,West,97.99,1.0,Consumer
 2025-02-04,Appliances,North,871.0,2.0,Consumer
 2025-02-04,Toys,North,8.0,12.0,Corporate
@@ -416,7 +405,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-02-08,Furniture,West,79.99,0.0,Consumer
 2025-02-09,Office Supplies,South,22.0,1.0,Consumer
 2025-02-09,Sporting Goods,North,80.0,1.0,Consumer
-2025-02-09,Furniture,North,-337.99,1.0,Consumer
 2025-02-09,Clothing,North,16.99,1.0,Consumer
 2025-02-09,Clothing,East,12.0,2.0,Consumer
 2025-02-09,Electronics,West,1047.99,1.0,Corporate
@@ -456,7 +444,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-02-12,Toys,East,25.0,6.0,Corporate
 2025-02-12,Toys,North,10.99,2.0,Consumer
 2025-02-13,Clothing,South,67.99,4.0,Corporate
-2025-02-13,Office Supplies,South,-25.0,1.0,Consumer
 2025-02-13,Clothing,South,16.0,3.0,Corporate
 2025-02-13,Electronics,South,617.0,0.0,Home Office
 2025-02-13,Clothing,South,11.99,10.0,Corporate
@@ -532,7 +519,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-02-21,Furniture,East,98.0,1.0,Home Office
 2025-02-21,Appliances,West,44.99,1.0,Consumer
 2025-02-21,Sporting Goods,North,116.99,1.0,Consumer
-2025-02-21,Furniture,South,-142.99,2.0,Corporate
 2025-02-21,Sporting Goods,West,162.99,1.0,Home Office
 2025-02-21,Electronics,East,560.0,2.0,Consumer
 2025-02-21,Home Decor,South,32.0,2.0,Home Office
@@ -595,7 +581,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-02-25,Home Decor,North,229.0,1.0,Consumer
 2025-02-25,Toys,South,39.0,2.0,Consumer
 2025-02-25,Appliances,East,699.0,1.0,Consumer
-2025-02-25,Sporting Goods,North,-14.99,2.0,Home Office
 2025-02-25,Home Decor,North,245.99,2.0,Consumer
 2025-02-25,Office Supplies,West,3.0,8.0,Corporate
 2025-02-25,Office Supplies,North,3.0,10.0,Home Office
@@ -692,7 +677,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-04,Toys,South,8.99,2.0,Consumer
 2025-03-04,Toys,South,7.99,5.0,Consumer
 2025-03-05,Office Supplies,East,4.99,8.0,Home Office
-2025-03-05,Home Decor,East,-25.99,1.0,Corporate
 2025-03-05,Electronics,North,234.0,1.0,Home Office
 2025-03-05,Appliances,East,790.99,1.0,Consumer
 2025-03-05,Office Supplies,West,2.99,2.0,Consumer
@@ -708,7 +692,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-06,Office Supplies,,2.99,7.0,Consumer
 2025-03-06,Clothing,East,14.99,3.0,Home Office
 2025-03-06,Furniture,,334.99,2.0,Consumer
-2025-03-06,Home Decor,West,-48.99,1.0,Corporate
 2025-03-06,Home Decor,South,77.99,1.0,Consumer
 2025-03-06,Office Supplies,North,3.99,24.0,Corporate
 2025-03-06,Sporting Goods,East,257.99,3.0,Consumer
@@ -800,7 +783,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-14,Office Supplies,East,2.99,36.0,Corporate
 2025-03-14,Sporting Goods,North,22.0,9.0,Corporate
 2025-03-14,Appliances,East,177.99,2.0,Consumer
-2025-03-14,Clothing,East,-19.0,1.0,Consumer
 2025-03-14,Sporting Goods,South,46.99,1.0,Corporate
 2025-03-14,Office Supplies,,34.0,6.0,Corporate
 2025-03-14,Toys,South,15.99,2.0,Corporate
@@ -811,13 +793,10 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-14,Home Decor,East,17.0,6.0,Corporate
 2025-03-14,Office Supplies,West,3.99,6.0,Consumer
 2025-03-14,Electronics,South,233.0,2.0,Consumer
-2025-03-15,Furniture,West,-239.99,1.0,Home Office
-2025-03-15,Furniture,North,-270.99,1.0,Corporate
 2025-03-15,Electronics,North,146.0,3.0,Corporate
 2025-03-15,Appliances,South,289.99,1.0,Home Office
 2025-03-15,Home Decor,East,99.99,4.0,Corporate
 2025-03-15,Home Decor,South,155.0,1.0,Home Office
-2025-03-15,Office Supplies,West,-15.0,2.0,Consumer
 2025-03-15,Clothing,South,22.99,2.0,Corporate
 2025-03-15,Office Supplies,East,2.99,16.0,Consumer
 2025-03-15,Appliances,West,252.99,1.0,Home Office
@@ -849,7 +828,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-18,Toys,South,11.99,5.0,Consumer
 2025-03-18,Office Supplies,South,9.99,14.0,Consumer
 2025-03-18,Office Supplies,West,4.0,16.0,Corporate
-2025-03-18,Furniture,South,-165.99,1.0,Corporate
 2025-03-18,Clothing,South,18.99,1.0,Home Office
 2025-03-18,Electronics,North,66.0,2.0,Consumer
 2025-03-18,Home Decor,South,12.0,2.0,Consumer
@@ -902,7 +880,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-23,Electronics,,235.99,1.0,Consumer
 2025-03-23,Sporting Goods,West,107.99,1.0,Consumer
 2025-03-24,Electronics,East,95.99,2.0,Corporate
-2025-03-24,Office Supplies,West,-2.99,1.0,Consumer
 2025-03-24,Sporting Goods,South,391.99,2.0,Corporate
 2025-03-24,Electronics,East,793.0,1.0,Consumer
 2025-03-24,Office Supplies,North,3.99,7.0,Consumer
@@ -944,7 +921,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-27,Office Supplies,East,5.99,12.0,Corporate
 2025-03-27,Toys,West,8.99,2.0,Consumer
 2025-03-28,Home Decor,North,26.99,3.0,Corporate
-2025-03-28,Furniture,North,-86.0,1.0,Consumer
 2025-03-28,Appliances,North,53.99,2.0,Home Office
 2025-03-28,Furniture,South,350.0,2.0,Consumer
 2025-03-28,Clothing,South,25.99,1.0,Corporate
@@ -967,7 +943,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-29,Home Decor,North,72.99,2.0,Home Office
 2025-03-30,Home Decor,East,69.99,2.0,Consumer
 2025-03-30,Office Supplies,West,36.0,14.0,Corporate
-2025-03-30,Toys,East,-73.0,1.0,Corporate
 2025-03-30,Sporting Goods,West,332.99,3.0,Home Office
 2025-03-30,Clothing,West,72.99,1.0,Home Office
 2025-03-30,Office Supplies,,40.99,1.0,Consumer
@@ -976,7 +951,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-03-30,Electronics,East,632.99,6.0,Corporate
 2025-03-30,Home Decor,West,18.99,2.0,Corporate
 2025-03-30,Clothing,East,119.0,3.0,Home Office
-2025-03-30,Appliances,West,-40.0,2.0,Consumer
 2025-03-30,Home Decor,North,82.99,9.0,Corporate
 2025-03-30,Appliances,West,307.0,1.0,Consumer
 2025-03-30,Electronics,West,408.0,4.0,Corporate
@@ -1030,7 +1004,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-03,Appliances,East,461.99,1.0,Consumer
 2025-04-03,Electronics,South,62.0,1.0,Consumer
 2025-04-03,Home Decor,East,22.0,9.0,Corporate
-2025-04-04,Office Supplies,East,-7.99,1.0,Consumer
 2025-04-04,Clothing,East,57.0,2.0,Home Office
 2025-04-04,Furniture,South,375.99,1.0,Home Office
 2025-04-04,Electronics,South,106.99,2.0,Consumer
@@ -1103,7 +1076,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-09,Office Supplies,South,3.0,8.0,Consumer
 2025-04-09,Appliances,South,39.99,1.0,Corporate
 2025-04-09,Clothing,South,13.0,4.0,Home Office
-2025-04-09,Furniture,West,-507.0,1.0,Consumer
 2025-04-09,Clothing,North,79.99,12.0,Corporate
 2025-04-09,Toys,West,11.99,1.0,Consumer
 2025-04-09,Office Supplies,East,41.99,2.0,Corporate
@@ -1116,7 +1088,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-10,Sporting Goods,West,342.99,2.0,Consumer
 2025-04-10,Electronics,East,65.99,2.0,Consumer
 2025-04-10,Appliances,East,142.99,4.0,Corporate
-2025-04-10,Office Supplies,South,-23.0,1.0,Corporate
 2025-04-10,Clothing,,47.99,1.0,Home Office
 2025-04-10,Clothing,South,41.0,1.0,Consumer
 2025-04-10,Clothing,South,32.0,2.0,Consumer
@@ -1172,9 +1143,7 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-13,Toys,East,7.99,18.0,Corporate
 2025-04-13,Appliances,South,787.99,1.0,Consumer
 2025-04-14,Toys,East,10.99,4.0,Consumer
-2025-04-14,Furniture,South,-496.0,2.0,Consumer
 2025-04-14,Clothing,West,12.99,1.0,Consumer
-2025-04-14,Sporting Goods,West,-63.99,1.0,Home Office
 2025-04-14,Toys,South,8.99,1.0,Consumer
 2025-04-14,Clothing,West,73.99,6.0,Corporate
 2025-04-14,Sporting Goods,North,38.99,1.0,Consumer
@@ -1190,7 +1159,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-15,Toys,West,52.99,1.0,Consumer
 2025-04-15,Toys,South,85.0,3.0,Home Office
 2025-04-15,Office Supplies,West,19.99,2.0,Home Office
-2025-04-15,Clothing,North,-36.99,2.0,Corporate
 2025-04-15,Toys,South,36.99,2.0,Consumer
 2025-04-15,Electronics,South,282.99,2.0,Corporate
 2025-04-15,Sporting Goods,East,15.99,2.0,Consumer
@@ -1202,7 +1170,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-16,Electronics,North,60.0,1.0,Consumer
 2025-04-16,Clothing,West,31.0,1.0,Home Office
 2025-04-16,Toys,South,71.99,1.0,Home Office
-2025-04-16,Toys,South,-49.0,1.0,Corporate
 2025-04-16,Clothing,South,67.99,6.0,Corporate
 2025-04-16,Clothing,,28.99,1.0,Consumer
 2025-04-16,Clothing,West,35.99,2.0,Consumer
@@ -1301,7 +1268,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-23,Home Decor,East,9.99,1.0,Consumer
 2025-04-23,Toys,West,31.99,4.0,Home Office
 2025-04-23,Office Supplies,West,17.99,2.0,Corporate
-2025-04-24,Furniture,North,-519.99,1.0,Corporate
 2025-04-24,Home Decor,South,24.0,1.0,Consumer
 2025-04-24,Electronics,East,162.99,1.0,Consumer
 2025-04-24,Toys,East,39.0,4.0,Corporate
@@ -1360,7 +1326,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-28,Sporting Goods,,151.0,4.0,Consumer
 2025-04-28,Sporting Goods,South,109.0,3.0,Consumer
 2025-04-28,Electronics,West,99.99,1.0,Home Office
-2025-04-28,Home Decor,North,-13.99,2.0,Corporate
 2025-04-28,Office Supplies,West,43.99,14.0,Consumer
 2025-04-28,Sporting Goods,,119.99,1.0,Consumer
 2025-04-28,Appliances,South,844.99,1.0,Home Office
@@ -1371,7 +1336,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-04-29,Clothing,North,12.0,4.0,Consumer
 2025-04-29,Office Supplies,West,4.99,14.0,Corporate
 2025-04-29,Furniture,South,336.0,1.0,Consumer
-2025-04-29,Furniture,South,-81.99,2.0,Consumer
 2025-04-29,Appliances,West,358.0,3.0,Consumer
 2025-04-29,Toys,West,14.0,8.0,Corporate
 2025-04-29,Toys,East,63.99,3.0,Consumer
@@ -1468,7 +1432,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-06,Toys,West,13.0,6.0,Consumer
 2025-05-06,Home Decor,North,10.0,1.0,Home Office
 2025-05-06,Home Decor,North,223.99,1.0,Consumer
-2025-05-06,Appliances,South,-657.99,2.0,Consumer
 2025-05-06,Electronics,East,431.99,1.0,Corporate
 2025-05-06,Electronics,East,125.99,2.0,Consumer
 2025-05-06,Sporting Goods,South,15.0,1.0,Consumer
@@ -1492,7 +1455,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-08,Sporting Goods,North,18.99,3.0,Consumer
 2025-05-08,Electronics,South,61.99,2.0,Consumer
 2025-05-08,Office Supplies,North,7.99,3.0,Corporate
-2025-05-08,Sporting Goods,South,-335.99,2.0,Corporate
 2025-05-08,Appliances,South,130.99,1.0,Consumer
 2025-05-08,Furniture,East,160.99,1.0,Home Office
 2025-05-08,Sporting Goods,North,99.0,2.0,Consumer
@@ -1545,7 +1507,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-11,Office Supplies,North,38.99,4.0,Home Office
 2025-05-11,Office Supplies,North,13.99,5.0,Consumer
 2025-05-11,Clothing,,23.0,5.0,Consumer
-2025-05-11,Furniture,West,-696.99,2.0,Consumer
 2025-05-11,Home Decor,West,21.99,8.0,Corporate
 2025-05-11,Clothing,West,63.99,2.0,Home Office
 2025-05-12,Electronics,,114.99,2.0,Corporate
@@ -1597,7 +1558,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-15,Office Supplies,South,15.99,6.0,Corporate
 2025-05-15,Electronics,South,69.0,2.0,Corporate
 2025-05-15,Clothing,North,12.0,1.0,Consumer
-2025-05-15,Furniture,North,-80.99,2.0,Corporate
 2025-05-15,Home Decor,North,30.0,3.0,Home Office
 2025-05-15,Electronics,West,375.99,1.0,Home Office
 2025-05-15,Clothing,North,13.99,3.0,Corporate
@@ -1683,7 +1643,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-22,Clothing,South,119.0,2.0,Home Office
 2025-05-22,Office Supplies,North,4.99,4.0,Consumer
 2025-05-22,Office Supplies,South,3.0,4.0,Consumer
-2025-05-22,Furniture,South,-80.99,2.0,Consumer
 2025-05-22,Clothing,East,26.99,3.0,Consumer
 2025-05-22,Toys,North,75.0,2.0,Corporate
 2025-05-23,Clothing,East,25.99,2.0,Consumer
@@ -1713,8 +1672,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-25,Office Supplies,North,5.99,4.0,Corporate
 2025-05-25,Home Decor,West,195.99,2.0,Consumer
 2025-05-25,Furniture,South,82.0,1.0,Consumer
-2025-05-25,Clothing,West,-59.99,1.0,Consumer
-2025-05-25,Office Supplies,East,-18.0,1.0,Consumer
 2025-05-25,Office Supplies,South,36.0,3.0,Home Office
 2025-05-25,Office Supplies,East,19.99,2.0,Corporate
 2025-05-25,Home Decor,East,14.99,1.0,Consumer
@@ -1757,7 +1714,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-28,Clothing,West,100.0,4.0,Consumer
 2025-05-28,Electronics,South,838.99,1.0,Consumer
 2025-05-28,Furniture,East,327.99,1.0,Consumer
-2025-05-29,Furniture,East,-81.99,1.0,Home Office
 2025-05-29,Electronics,West,270.0,1.0,Consumer
 2025-05-29,Office Supplies,South,2.99,16.0,Corporate
 2025-05-29,Office Supplies,North,3.99,2.0,Consumer
@@ -1779,7 +1735,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-30,Home Decor,West,40.99,2.0,Consumer
 2025-05-30,Office Supplies,East,5.99,11.0,Consumer
 2025-05-30,Clothing,North,24.99,1.0,Consumer
-2025-05-30,Office Supplies,South,-4.99,1.0,Home Office
 2025-05-30,Furniture,South,235.99,1.0,Consumer
 2025-05-30,Appliances,South,51.0,1.0,Corporate
 2025-05-30,Electronics,West,357.99,2.0,Consumer
@@ -1788,7 +1743,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-05-31,Home Decor,,50.99,3.0,Consumer
 2025-05-31,Toys,West,8.0,1.0,Consumer
 2025-05-31,Home Decor,East,46.0,4.0,Corporate
-2025-05-31,Office Supplies,North,-3.0,1.0,Consumer
 2025-05-31,Office Supplies,South,10.99,3.0,Home Office
 2025-05-31,Office Supplies,North,4.99,4.0,Consumer
 2025-05-31,Sporting Goods,North,237.0,2.0,Corporate
@@ -1843,7 +1797,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-04,Electronics,West,623.99,2.0,Consumer
 2025-06-04,Home Decor,North,219.99,3.0,Consumer
 2025-06-05,Toys,North,76.99,3.0,Consumer
-2025-06-05,Clothing,South,-92.99,1.0,Corporate
 2025-06-05,Clothing,East,11.99,3.0,Consumer
 2025-06-05,Furniture,East,699.99,3.0,Corporate
 2025-06-05,Furniture,West,478.0,2.0,Corporate
@@ -1861,7 +1814,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-06,Home Decor,East,183.0,2.0,Corporate
 2025-06-06,Electronics,West,234.99,1.0,Consumer
 2025-06-06,Office Supplies,South,5.0,4.0,Home Office
-2025-06-06,Office Supplies,South,-18.99,1.0,Consumer
 2025-06-06,Electronics,West,203.99,3.0,Consumer
 2025-06-06,Furniture,South,111.0,1.0,Home Office
 2025-06-06,Appliances,South,57.99,3.0,Consumer
@@ -1905,7 +1857,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-10,Electronics,West,604.0,2.0,Consumer
 2025-06-10,Clothing,North,99.99,1.0,Consumer
 2025-06-10,Toys,West,22.99,1.0,Home Office
-2025-06-10,Furniture,West,-289.99,1.0,Consumer
 2025-06-10,Office Supplies,East,14.0,0.0,Consumer
 2025-06-10,Toys,North,7.99,1.0,Consumer
 2025-06-10,Furniture,South,1075.0,2.0,Corporate
@@ -1924,7 +1875,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-12,Toys,East,21.99,1.0,Consumer
 2025-06-12,Electronics,West,995.99,1.0,Consumer
 2025-06-12,Clothing,North,68.99,1.0,Consumer
-2025-06-12,Home Decor,West,-20.99,2.0,Consumer
 2025-06-12,Toys,South,24.99,1.0,Consumer
 2025-06-12,Clothing,North,44.0,3.0,Corporate
 2025-06-12,Home Decor,West,135.99,1.0,Consumer
@@ -1939,7 +1889,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-13,Electronics,South,438.0,3.0,Consumer
 2025-06-13,Clothing,East,14.99,1.0,Consumer
 2025-06-13,Home Decor,North,11.99,2.0,Consumer
-2025-06-13,Home Decor,South,-17.0,2.0,Consumer
 2025-06-13,Furniture,South,87.99,3.0,Corporate
 2025-06-13,Sporting Goods,North,380.99,6.0,Corporate
 2025-06-13,Sporting Goods,West,82.0,3.0,Consumer
@@ -2001,7 +1950,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-18,Appliances,West,73.99,3.0,Consumer
 2025-06-18,Appliances,West,884.99,2.0,Corporate
 2025-06-18,Toys,South,59.99,2.0,Home Office
-2025-06-19,Sporting Goods,West,-15.99,1.0,Consumer
 2025-06-19,Furniture,South,401.0,2.0,Consumer
 2025-06-19,Electronics,West,941.0,1.0,Consumer
 2025-06-19,Office Supplies,North,23.0,28.0,Corporate
@@ -2026,7 +1974,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-20,Toys,East,27.99,2.0,Consumer
 2025-06-20,Home Decor,South,200.99,4.0,Consumer
 2025-06-20,Furniture,South,146.99,1.0,Consumer
-2025-06-20,Toys,East,-9.99,2.0,Consumer
 2025-06-20,Sporting Goods,South,180.99,1.0,Home Office
 2025-06-20,Electronics,North,65.0,1.0,Corporate
 2025-06-20,Office Supplies,North,11.0,4.0,Corporate
@@ -2055,7 +2002,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-22,Electronics,West,551.0,2.0,Corporate
 2025-06-22,Sporting Goods,West,91.0,2.0,Corporate
 2025-06-22,Toys,East,56.99,1.0,Home Office
-2025-06-22,Home Decor,North,-51.99,2.0,Home Office
 2025-06-22,Appliances,South,120.0,1.0,Consumer
 2025-06-22,Home Decor,North,70.0,6.0,Corporate
 2025-06-22,Appliances,East,470.99,3.0,Consumer
@@ -2152,7 +2098,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-06-29,Electronics,West,621.99,1.0,Home Office
 2025-06-29,Office Supplies,South,40.99,3.0,Consumer
 2025-06-29,Home Decor,North,20.99,2.0,Home Office
-2025-06-29,Furniture,East,-271.99,0.0,Consumer
 2025-06-29,Electronics,South,68.99,1.0,Consumer
 2025-06-29,Electronics,West,120.99,1.0,Consumer
 2025-06-29,Office Supplies,North,3.99,20.0,Consumer
@@ -2271,10 +2216,8 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-07,Sporting Goods,West,322.99,3.0,Consumer
 2025-07-07,Electronics,South,111.99,3.0,Corporate
 2025-07-07,Appliances,East,349.99,1.0,Consumer
-2025-07-08,Electronics,South,-515.0,1.0,Home Office
 2025-07-08,Sporting Goods,East,55.99,2.0,Consumer
 2025-07-08,Office Supplies,South,12.99,1.0,Consumer
-2025-07-08,Furniture,North,-248.99,1.0,Corporate
 2025-07-08,Appliances,North,434.99,1.0,Home Office
 2025-07-08,Sporting Goods,West,273.99,3.0,Consumer
 2025-07-08,Clothing,West,37.0,3.0,Home Office
@@ -2293,7 +2236,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-10,Toys,West,77.99,3.0,Home Office
 2025-07-10,Office Supplies,North,6.99,7.0,Corporate
 2025-07-10,Sporting Goods,North,88.0,2.0,Consumer
-2025-07-10,Furniture,South,-158.99,2.0,Consumer
 2025-07-10,Furniture,West,230.99,2.0,Home Office
 2025-07-10,Sporting Goods,East,330.99,1.0,Consumer
 2025-07-10,Office Supplies,South,4.99,6.0,Consumer
@@ -2308,7 +2250,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-10,Office Supplies,,5.99,2.0,Consumer
 2025-07-10,Home Decor,East,23.0,2.0,Consumer
 2025-07-10,Office Supplies,West,8.0,5.0,Consumer
-2025-07-10,Furniture,South,-289.99,1.0,Consumer
 2025-07-10,Furniture,West,90.99,3.0,Home Office
 2025-07-11,Electronics,West,125.99,1.0,Consumer
 2025-07-11,Toys,North,30.0,6.0,Corporate
@@ -2378,7 +2319,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-17,Furniture,South,383.99,4.0,Corporate
 2025-07-17,Office Supplies,North,3.0,14.0,Corporate
 2025-07-17,Electronics,East,726.99,2.0,Corporate
-2025-07-17,Furniture,South,-537.99,1.0,Consumer
 2025-07-17,Office Supplies,,4.99,1.0,Consumer
 2025-07-17,Toys,East,55.0,4.0,Consumer
 2025-07-17,Toys,North,32.99,4.0,Consumer
@@ -2391,7 +2331,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-18,Electronics,East,249.99,1.0,Home Office
 2025-07-18,Clothing,West,51.99,3.0,Consumer
 2025-07-18,Electronics,East,157.0,2.0,Corporate
-2025-07-18,Office Supplies,South,-5.99,2.0,Consumer
 2025-07-18,Furniture,East,154.99,1.0,Consumer
 2025-07-18,Toys,South,8.0,1.0,Consumer
 2025-07-18,Electronics,West,205.99,2.0,Corporate
@@ -2437,7 +2376,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-22,Appliances,East,130.99,3.0,Consumer
 2025-07-22,Clothing,West,25.99,6.0,Corporate
 2025-07-22,Appliances,South,752.99,1.0,Consumer
-2025-07-22,Toys,West,-77.0,1.0,Consumer
 2025-07-22,Home Decor,East,183.99,2.0,Corporate
 2025-07-22,Office Supplies,South,5.99,2.0,Consumer
 2025-07-22,Furniture,North,936.99,1.0,Consumer
@@ -2450,7 +2388,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-23,Toys,South,28.0,1.0,Consumer
 2025-07-23,Furniture,East,232.0,1.0,Consumer
 2025-07-23,Clothing,South,20.99,4.0,Corporate
-2025-07-23,Furniture,North,-174.99,1.0,Corporate
 2025-07-23,Sporting Goods,South,31.99,1.0,Consumer
 2025-07-24,Clothing,West,56.99,9.0,Corporate
 2025-07-24,Electronics,South,285.0,2.0,Consumer
@@ -2497,7 +2434,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-27,Furniture,South,353.99,3.0,Home Office
 2025-07-27,Office Supplies,West,3.99,1.0,Consumer
 2025-07-27,Home Decor,West,126.99,2.0,Consumer
-2025-07-27,Clothing,South,-73.99,1.0,Consumer
 2025-07-27,Sporting Goods,North,18.99,2.0,Corporate
 2025-07-27,Electronics,,246.0,2.0,Consumer
 2025-07-28,Toys,,7.99,5.0,Consumer
@@ -2509,7 +2445,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-07-28,Electronics,East,364.0,1.0,Consumer
 2025-07-28,Electronics,South,114.99,1.0,Consumer
 2025-07-28,Furniture,South,651.99,4.0,Corporate
-2025-07-28,Sporting Goods,West,-22.0,2.0,Home Office
 2025-07-28,Appliances,West,237.99,2.0,Corporate
 2025-07-28,Electronics,North,670.99,2.0,Consumer
 2025-07-28,Furniture,South,1022.99,1.0,Home Office
@@ -2592,7 +2527,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-03,Home Decor,South,235.99,1.0,Consumer
 2025-08-03,Sporting Goods,East,147.99,1.0,Consumer
 2025-08-04,Toys,North,70.99,6.0,Corporate
-2025-08-04,Furniture,North,-182.0,1.0,Corporate
 2025-08-04,Office Supplies,South,28.0,3.0,Consumer
 2025-08-04,Office Supplies,North,4.99,5.0,Home Office
 2025-08-04,Home Decor,West,95.99,5.0,Consumer
@@ -2612,7 +2546,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-05,Appliances,South,842.99,2.0,Corporate
 2025-08-05,Sporting Goods,North,269.99,3.0,Home Office
 2025-08-05,Sporting Goods,South,288.99,1.0,Consumer
-2025-08-06,Office Supplies,South,-2.99,1.0,Corporate
 2025-08-06,Sporting Goods,South,218.0,2.0,Consumer
 2025-08-06,Furniture,East,118.99,2.0,Corporate
 2025-08-06,Electronics,,460.0,1.0,Consumer
@@ -2635,7 +2568,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-07,Toys,South,28.99,2.0,Home Office
 2025-08-07,Electronics,West,749.0,2.0,Consumer
 2025-08-07,Clothing,South,30.0,0.0,Corporate
-2025-08-07,Electronics,East,-458.99,2.0,Consumer
 2025-08-07,Sporting Goods,North,24.99,1.0,Consumer
 2025-08-07,Toys,North,26.99,1.0,Consumer
 2025-08-07,Office Supplies,West,16.99,2.0,Consumer
@@ -2645,7 +2577,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-08,Clothing,West,111.0,5.0,Corporate
 2025-08-08,Electronics,West,1128.99,1.0,Consumer
 2025-08-08,Appliances,West,47.99,1.0,Consumer
-2025-08-08,Electronics,West,-1357.99,1.0,Corporate
 2025-08-08,Toys,South,8.0,1.0,Consumer
 2025-08-08,Appliances,West,43.99,1.0,Consumer
 2025-08-08,Sporting Goods,South,26.99,1.0,Corporate
@@ -2713,7 +2644,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-13,Electronics,West,187.99,2.0,Home Office
 2025-08-13,Electronics,East,240.0,1.0,Corporate
 2025-08-13,Office Supplies,South,21.0,6.0,Home Office
-2025-08-13,Furniture,North,-213.99,1.0,Consumer
 2025-08-13,Electronics,North,429.0,2.0,Corporate
 2025-08-13,Electronics,South,68.0,1.0,Consumer
 2025-08-13,Clothing,South,68.99,1.0,Consumer
@@ -2725,7 +2655,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-14,Sporting Goods,East,357.99,1.0,Consumer
 2025-08-14,Home Decor,South,18.0,2.0,Consumer
 2025-08-14,Toys,North,44.99,1.0,Consumer
-2025-08-14,Furniture,South,-134.99,1.0,Consumer
 2025-08-14,Sporting Goods,South,19.0,1.0,Consumer
 2025-08-14,Appliances,North,799.99,1.0,Consumer
 2025-08-14,Furniture,North,81.99,1.0,Corporate
@@ -2744,7 +2673,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-15,Toys,South,55.99,1.0,Consumer
 2025-08-15,Office Supplies,West,21.99,21.0,Corporate
 2025-08-15,Home Decor,South,51.99,10.0,Corporate
-2025-08-15,Home Decor,South,-16.0,2.0,Consumer
 2025-08-15,Furniture,North,87.0,2.0,Consumer
 2025-08-15,Electronics,West,1372.99,1.0,Corporate
 2025-08-16,Office Supplies,North,32.99,1.0,Consumer
@@ -2762,14 +2690,11 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-17,Office Supplies,West,17.99,45.0,Corporate
 2025-08-17,Clothing,East,13.99,4.0,Consumer
 2025-08-17,Furniture,North,82.99,3.0,Corporate
-2025-08-17,Office Supplies,South,-42.0,1.0,Consumer
-2025-08-17,Furniture,North,-219.0,2.0,Corporate
 2025-08-17,Sporting Goods,North,302.99,1.0,Corporate
 2025-08-17,Furniture,West,1077.0,3.0,Corporate
 2025-08-17,Clothing,East,59.99,1.0,Consumer
 2025-08-17,Office Supplies,North,6.99,3.0,Corporate
 2025-08-17,Electronics,West,471.0,1.0,Consumer
-2025-08-18,Sporting Goods,South,-165.99,2.0,Consumer
 2025-08-18,Home Decor,West,61.99,4.0,Corporate
 2025-08-18,Electronics,South,69.99,1.0,Corporate
 2025-08-18,Home Decor,West,135.99,3.0,Corporate
@@ -2779,12 +2704,10 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-19,Clothing,North,53.99,1.0,Consumer
 2025-08-19,Clothing,West,77.99,2.0,Consumer
 2025-08-19,Office Supplies,West,25.99,2.0,Consumer
-2025-08-19,Sporting Goods,North,-148.99,1.0,Corporate
 2025-08-19,Office Supplies,North,6.99,14.0,Home Office
 2025-08-19,Office Supplies,East,38.99,1.0,Home Office
 2025-08-19,Furniture,South,352.99,1.0,Consumer
 2025-08-19,Electronics,East,905.99,6.0,Corporate
-2025-08-19,Furniture,North,-79.99,1.0,Consumer
 2025-08-20,Office Supplies,East,2.99,5.0,Corporate
 2025-08-20,Office Supplies,North,7.0,19.0,Home Office
 2025-08-20,Toys,East,8.0,1.0,Corporate
@@ -2827,7 +2750,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-22,Office Supplies,East,2.99,12.0,Consumer
 2025-08-23,Electronics,North,174.0,1.0,Consumer
 2025-08-23,Toys,North,35.0,2.0,Consumer
-2025-08-23,Furniture,North,-1044.0,1.0,Consumer
 2025-08-23,Electronics,West,333.0,6.0,Corporate
 2025-08-23,Office Supplies,South,6.99,7.0,Consumer
 2025-08-23,Toys,West,42.99,2.0,Consumer
@@ -2840,8 +2762,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-23,Sporting Goods,East,72.99,2.0,Consumer
 2025-08-24,Home Decor,North,72.99,2.0,Corporate
 2025-08-24,Appliances,West,98.0,1.0,Home Office
-2025-08-24,Furniture,North,-718.99,2.0,Consumer
-2025-08-24,Furniture,North,-129.99,1.0,Consumer
 2025-08-24,Furniture,West,416.99,2.0,Consumer
 2025-08-24,Toys,West,11.99,2.0,Consumer
 2025-08-24,Office Supplies,East,21.99,10.0,Consumer
@@ -2881,7 +2801,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-26,Furniture,South,207.0,1.0,Consumer
 2025-08-26,Clothing,North,101.99,3.0,Corporate
 2025-08-26,Office Supplies,East,3.0,20.0,Corporate
-2025-08-26,Furniture,West,-80.0,1.0,Consumer
 2025-08-27,Office Supplies,East,33.99,20.0,Consumer
 2025-08-27,Clothing,West,11.99,9.0,Corporate
 2025-08-27,Home Decor,West,35.0,4.0,Consumer
@@ -2908,7 +2827,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-29,Electronics,West,434.99,1.0,Home Office
 2025-08-29,Office Supplies,West,3.99,6.0,Consumer
 2025-08-29,Furniture,South,768.99,2.0,Corporate
-2025-08-29,Office Supplies,West,-17.99,2.0,Corporate
 2025-08-29,Toys,South,72.99,3.0,Corporate
 2025-08-29,Electronics,North,355.0,1.0,Consumer
 2025-08-29,Office Supplies,West,32.99,1.0,Consumer
@@ -2917,7 +2835,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-08-29,Home Decor,West,18.0,10.0,Corporate
 2025-08-29,Home Decor,South,212.99,1.0,Consumer
 2025-08-29,Appliances,South,59.0,3.0,Corporate
-2025-08-29,Furniture,South,-854.0,1.0,Consumer
 2025-08-29,Clothing,South,26.99,3.0,Corporate
 2025-08-29,Toys,East,15.0,4.0,Consumer
 2025-08-29,Clothing,East,93.0,4.0,Consumer
@@ -2966,7 +2883,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-02,Office Supplies,East,23.99,16.0,Consumer
 2025-09-02,Sporting Goods,South,207.99,2.0,Home Office
 2025-09-02,Home Decor,South,116.99,2.0,Consumer
-2025-09-02,Electronics,West,-125.99,2.0,Consumer
 2025-09-02,Clothing,South,23.99,4.0,Corporate
 2025-09-02,Toys,West,12.99,1.0,Consumer
 2025-09-02,Electronics,West,60.99,1.0,Consumer
@@ -2979,7 +2895,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-03,Toys,East,35.0,1.0,Consumer
 2025-09-03,Office Supplies,East,2.99,5.0,Consumer
 2025-09-03,Sporting Goods,North,182.0,2.0,Consumer
-2025-09-03,Electronics,East,-66.0,2.0,Consumer
 2025-09-03,Clothing,East,14.0,1.0,Consumer
 2025-09-03,Electronics,South,1076.0,1.0,Consumer
 2025-09-03,Toys,North,8.99,4.0,Corporate
@@ -2998,7 +2913,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-04,Electronics,South,366.99,9.0,Corporate
 2025-09-04,Furniture,West,171.99,1.0,Consumer
 2025-09-04,Toys,East,30.99,3.0,Corporate
-2025-09-04,Clothing,East,-35.99,1.0,Home Office
 2025-09-04,Electronics,East,967.99,1.0,Consumer
 2025-09-04,Home Decor,North,50.0,4.0,Corporate
 2025-09-04,Electronics,North,302.0,1.0,Consumer
@@ -3010,7 +2924,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-04,Toys,West,81.0,2.0,Corporate
 2025-09-04,Sporting Goods,South,17.0,1.0,Consumer
 2025-09-04,Sporting Goods,North,189.99,4.0,Consumer
-2025-09-04,Furniture,East,-607.0,1.0,Corporate
 2025-09-04,Clothing,East,115.99,6.0,Corporate
 2025-09-04,Appliances,West,600.0,6.0,Corporate
 2025-09-04,Toys,West,68.99,1.0,Home Office
@@ -3027,7 +2940,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-06,Electronics,West,673.0,2.0,Corporate
 2025-09-06,Home Decor,North,211.99,2.0,Consumer
 2025-09-06,Office Supplies,West,43.99,2.0,Consumer
-2025-09-06,Clothing,West,-22.0,1.0,Consumer
 2025-09-06,Office Supplies,North,35.0,3.0,Corporate
 2025-09-06,Office Supplies,South,25.0,4.0,Consumer
 2025-09-06,Sporting Goods,East,185.99,1.0,Home Office
@@ -3050,7 +2962,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-07,Toys,East,45.99,3.0,Home Office
 2025-09-08,Furniture,North,129.99,3.0,Consumer
 2025-09-08,Clothing,South,23.99,5.0,Consumer
-2025-09-08,Clothing,North,-14.99,1.0,Home Office
 2025-09-08,Electronics,West,62.99,2.0,Corporate
 2025-09-08,Home Decor,South,131.0,1.0,Home Office
 2025-09-08,Home Decor,East,109.99,2.0,Consumer
@@ -3060,7 +2971,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-08,Electronics,,838.99,3.0,Consumer
 2025-09-08,Clothing,North,33.99,6.0,Corporate
 2025-09-08,Home Decor,East,39.0,3.0,Consumer
-2025-09-09,Furniture,South,-154.0,2.0,Consumer
 2025-09-09,Electronics,South,1046.99,1.0,Consumer
 2025-09-09,Home Decor,West,51.99,2.0,Consumer
 2025-09-09,Clothing,West,109.99,1.0,Consumer
@@ -3101,7 +3011,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-12,Electronics,North,1109.99,3.0,Consumer
 2025-09-12,Furniture,South,939.99,3.0,Corporate
 2025-09-12,Electronics,North,66.0,1.0,Consumer
-2025-09-12,Appliances,South,-85.99,1.0,Home Office
 2025-09-12,Appliances,North,824.99,6.0,Corporate
 2025-09-12,Clothing,West,17.0,3.0,Consumer
 2025-09-12,Clothing,West,31.99,9.0,Corporate
@@ -3113,7 +3022,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-13,Office Supplies,East,43.99,8.0,Consumer
 2025-09-13,Clothing,South,119.99,2.0,Corporate
 2025-09-13,Furniture,East,218.99,1.0,Consumer
-2025-09-13,Home Decor,East,-219.0,2.0,Consumer
 2025-09-13,Office Supplies,North,38.99,15.0,Corporate
 2025-09-13,Home Decor,North,84.99,3.0,Corporate
 2025-09-13,Office Supplies,North,4.99,6.0,Corporate
@@ -3187,7 +3095,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-21,Sporting Goods,South,205.99,3.0,Consumer
 2025-09-21,Office Supplies,West,12.99,2.0,Consumer
 2025-09-21,Home Decor,,11.99,1.0,Corporate
-2025-09-21,Clothing,East,-12.99,1.0,Consumer
 2025-09-21,Office Supplies,North,40.99,18.0,Consumer
 2025-09-21,Clothing,West,13.99,2.0,Consumer
 2025-09-21,Clothing,West,15.0,2.0,Consumer
@@ -3197,14 +3104,12 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-21,Clothing,South,11.99,15.0,Corporate
 2025-09-21,Appliances,South,211.99,1.0,Consumer
 2025-09-21,Office Supplies,South,5.99,8.0,Consumer
-2025-09-21,Toys,South,-73.0,1.0,Consumer
 2025-09-22,Appliances,West,764.99,1.0,Consumer
 2025-09-22,Electronics,West,110.99,1.0,Corporate
 2025-09-22,Clothing,West,30.0,6.0,Corporate
 2025-09-22,Sporting Goods,South,146.0,6.0,Corporate
 2025-09-22,Clothing,South,54.99,2.0,Consumer
 2025-09-22,Toys,North,38.99,3.0,Consumer
-2025-09-22,Sporting Goods,East,-82.99,2.0,Consumer
 2025-09-22,Clothing,South,61.0,3.0,Consumer
 2025-09-22,Clothing,West,99.99,1.0,Home Office
 2025-09-22,Appliances,East,44.99,1.0,Home Office
@@ -3218,7 +3123,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-23,Home Decor,North,135.99,1.0,Consumer
 2025-09-23,Toys,West,27.99,9.0,Corporate
 2025-09-24,Office Supplies,East,6.99,13.0,Home Office
-2025-09-24,Furniture,East,-507.0,1.0,Corporate
 2025-09-24,Electronics,West,594.99,2.0,Home Office
 2025-09-24,Electronics,West,60.0,3.0,Consumer
 2025-09-24,Clothing,North,27.99,1.0,Consumer
@@ -3236,9 +3140,7 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-25,Clothing,North,11.99,2.0,Consumer
 2025-09-25,Clothing,,28.99,1.0,Consumer
 2025-09-25,Toys,South,7.99,2.0,Consumer
-2025-09-25,Toys,North,-80.0,1.0,Corporate
 2025-09-25,Appliances,West,291.99,2.0,Consumer
-2025-09-25,Sporting Goods,West,-35.0,2.0,Consumer
 2025-09-25,Clothing,East,13.99,6.0,Corporate
 2025-09-25,Office Supplies,West,7.99,4.0,Consumer
 2025-09-25,Clothing,South,28.99,2.0,Consumer
@@ -3249,7 +3151,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-26,Toys,South,20.99,3.0,Consumer
 2025-09-26,Office Supplies,East,11.99,1.0,Home Office
 2025-09-26,Clothing,North,107.0,2.0,Consumer
-2025-09-26,Clothing,South,-22.99,2.0,Home Office
 2025-09-26,Sporting Goods,North,128.99,9.0,Corporate
 2025-09-26,Office Supplies,South,26.99,6.0,Corporate
 2025-09-26,Electronics,West,883.99,1.0,Consumer
@@ -3259,7 +3160,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-27,Electronics,North,571.99,2.0,Corporate
 2025-09-27,Electronics,North,95.99,3.0,Corporate
 2025-09-27,Appliances,South,635.99,3.0,Consumer
-2025-09-27,Electronics,West,-339.0,2.0,Consumer
 2025-09-27,Electronics,West,1189.99,2.0,Consumer
 2025-09-27,Office Supplies,East,25.99,14.0,Consumer
 2025-09-27,Office Supplies,West,13.0,3.0,Consumer
@@ -3272,7 +3172,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-09-28,Office Supplies,East,29.0,20.0,Home Office
 2025-09-28,Furniture,West,944.99,2.0,Consumer
 2025-09-28,Sporting Goods,South,101.99,1.0,Corporate
-2025-09-28,Sporting Goods,South,-242.0,1.0,Home Office
 2025-09-28,Electronics,West,1321.99,3.0,Home Office
 2025-09-28,Electronics,West,538.99,2.0,Consumer
 2025-09-28,Home Decor,East,9.99,2.0,Consumer
@@ -3327,7 +3226,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-10-02,Clothing,North,20.0,2.0,Corporate
 2025-10-02,Electronics,North,1135.99,2.0,Consumer
 2025-10-02,Office Supplies,South,3.99,12.0,Corporate
-2025-10-02,Furniture,,-83.0,1.0,Corporate
 2025-10-03,Clothing,South,70.99,2.0,Consumer
 2025-10-03,Electronics,West,916.99,4.0,Corporate
 2025-10-03,Electronics,South,939.0,3.0,Consumer
@@ -3372,7 +3270,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-10-06,Furniture,South,494.99,2.0,Corporate
 2025-10-06,Toys,North,9.99,2.0,Corporate
 2025-10-07,Home Decor,West,14.0,5.0,Home Office
-2025-10-07,Home Decor,,-239.99,1.0,Corporate
 2025-10-07,Electronics,East,84.0,1.0,Consumer
 2025-10-07,Sporting Goods,East,15.99,4.0,Consumer
 2025-10-07,Clothing,South,17.99,5.0,Consumer
@@ -3407,7 +3304,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-10-09,Sporting Goods,South,106.99,2.0,Corporate
 2025-10-09,Clothing,West,66.99,2.0,Home Office
 2025-10-09,Clothing,South,74.99,4.0,Consumer
-2025-10-09,Home Decor,West,-15.99,1.0,Consumer
 2025-10-09,Office Supplies,West,6.0,4.0,Consumer
 2025-10-09,Electronics,South,103.99,1.0,Consumer
 2025-10-09,Clothing,East,15.0,6.0,Corporate
@@ -3520,7 +3416,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-10-18,Clothing,North,102.99,1.0,Home Office
 2025-10-18,Electronics,South,1137.99,2.0,Consumer
 2025-10-18,Office Supplies,South,3.99,3.0,Consumer
-2025-10-18,Furniture,West,-477.0,1.0,Consumer
 2025-10-18,Home Decor,South,9.99,1.0,Consumer
 2025-10-18,Office Supplies,East,2.99,6.0,Consumer
 2025-10-18,Appliances,East,656.99,1.0,Home Office
@@ -3586,7 +3481,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-10-22,Office Supplies,East,3.99,10.0,Consumer
 2025-10-22,Clothing,,12.99,3.0,Consumer
 2025-10-22,Toys,North,7.99,2.0,Corporate
-2025-10-22,Furniture,East,-85.99,1.0,Consumer
 2025-10-22,Office Supplies,North,22.99,40.0,Corporate
 2025-10-22,Office Supplies,South,23.0,39.0,Corporate
 2025-10-23,Appliances,North,666.99,2.0,Corporate
@@ -3609,7 +3503,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-10-24,Electronics,West,61.99,1.0,Consumer
 2025-10-24,Clothing,West,11.99,4.0,Corporate
 2025-10-24,Clothing,North,17.99,2.0,Corporate
-2025-10-24,Clothing,South,-14.99,1.0,Consumer
 2025-10-24,Home Decor,East,120.99,1.0,Consumer
 2025-10-24,Office Supplies,East,20.99,11.0,Consumer
 2025-10-24,Toys,East,14.99,1.0,Consumer
@@ -3677,12 +3570,10 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-10-29,Electronics,East,1308.0,2.0,Consumer
 2025-10-29,Office Supplies,North,42.99,16.0,Corporate
 2025-10-29,Electronics,West,198.99,1.0,Consumer
-2025-10-29,Clothing,West,-46.99,2.0,Home Office
 2025-10-29,Appliances,South,573.0,1.0,Consumer
 2025-10-30,Furniture,South,530.99,1.0,Consumer
 2025-10-30,Appliances,South,114.99,0.0,Consumer
 2025-10-30,Electronics,West,1061.99,3.0,Home Office
-2025-10-30,Office Supplies,North,-3.99,1.0,Home Office
 2025-10-30,Electronics,East,124.0,2.0,Consumer
 2025-10-30,Sporting Goods,West,173.0,2.0,Corporate
 2025-10-30,Furniture,East,129.99,3.0,Corporate
@@ -3709,7 +3600,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-01,Toys,East,7.99,5.0,Consumer
 2025-11-01,Electronics,West,1273.99,1.0,Consumer
 2025-11-01,Sporting Goods,North,36.99,3.0,Consumer
-2025-11-01,Office Supplies,East,-3.99,1.0,Corporate
 2025-11-01,Office Supplies,South,2.99,7.0,Consumer
 2025-11-01,Home Decor,North,38.0,1.0,Corporate
 2025-11-01,Clothing,South,55.99,1.0,Corporate
@@ -3872,7 +3762,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-10,Sporting Goods,South,76.99,4.0,Corporate
 2025-11-10,Electronics,North,498.0,2.0,Corporate
 2025-11-10,Clothing,West,14.99,2.0,Corporate
-2025-11-10,Furniture,North,-462.0,2.0,Consumer
 2025-11-10,Furniture,South,251.99,3.0,Corporate
 2025-11-10,Office Supplies,South,5.99,3.0,Consumer
 2025-11-10,Electronics,East,569.99,1.0,Home Office
@@ -3897,14 +3786,12 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-11,Clothing,North,105.99,3.0,Corporate
 2025-11-11,Sporting Goods,South,115.0,3.0,Corporate
 2025-11-12,Electronics,,249.99,2.0,Corporate
-2025-11-12,Toys,South,-19.99,2.0,Corporate
 2025-11-12,Electronics,West,723.0,4.0,Corporate
 2025-11-12,Clothing,South,42.99,3.0,Home Office
 2025-11-12,Electronics,North,1232.99,3.0,Consumer
 2025-11-12,Home Decor,South,12.99,2.0,Home Office
 2025-11-12,Sporting Goods,South,371.99,1.0,Consumer
 2025-11-12,Sporting Goods,West,56.99,2.0,Consumer
-2025-11-12,Electronics,West,-152.99,1.0,Consumer
 2025-11-12,Sporting Goods,South,217.99,0.0,Consumer
 2025-11-12,Toys,North,32.0,2.0,Consumer
 2025-11-12,Furniture,South,340.99,1.0,Consumer
@@ -3936,10 +3823,8 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-13,Office Supplies,South,4.99,4.0,Corporate
 2025-11-13,Electronics,North,1169.99,1.0,Home Office
 2025-11-13,Clothing,North,20.99,2.0,Home Office
-2025-11-13,Office Supplies,South,-8.99,2.0,Consumer
 2025-11-13,Office Supplies,North,2.99,14.0,Corporate
 2025-11-13,Office Supplies,South,3.99,9.0,Consumer
-2025-11-13,Office Supplies,West,-6.99,1.0,Consumer
 2025-11-13,Appliances,South,57.99,2.0,Corporate
 2025-11-13,Clothing,West,67.0,2.0,Corporate
 2025-11-13,Office Supplies,North,33.0,26.0,Corporate
@@ -3958,7 +3843,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-14,Electronics,North,142.99,2.0,Corporate
 2025-11-14,Office Supplies,South,24.0,16.0,Consumer
 2025-11-14,Office Supplies,East,19.99,4.0,Corporate
-2025-11-14,Appliances,East,-128.0,2.0,Consumer
 2025-11-14,Sporting Goods,South,18.99,1.0,Consumer
 2025-11-14,Appliances,South,174.99,3.0,Consumer
 2025-11-14,Appliances,East,97.99,1.0,Consumer
@@ -4016,7 +3900,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-17,Appliances,West,810.99,1.0,Consumer
 2025-11-17,Electronics,West,703.99,1.0,Consumer
 2025-11-17,Electronics,West,232.0,1.0,Consumer
-2025-11-17,Appliances,East,-102.0,1.0,Corporate
 2025-11-17,Appliances,East,162.99,1.0,Corporate
 2025-11-17,Electronics,West,359.99,1.0,Consumer
 2025-11-17,Clothing,West,47.99,2.0,Corporate
@@ -4028,7 +3911,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-18,Office Supplies,East,27.0,3.0,Home Office
 2025-11-18,Furniture,East,304.99,1.0,Consumer
 2025-11-18,Home Decor,North,242.99,3.0,Consumer
-2025-11-18,Furniture,South,-614.99,2.0,Consumer
 2025-11-18,Toys,South,29.99,3.0,Home Office
 2025-11-18,Clothing,North,37.99,6.0,Corporate
 2025-11-18,Sporting Goods,East,33.99,2.0,Consumer
@@ -4081,7 +3963,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-21,Office Supplies,East,9.99,24.0,Corporate
 2025-11-21,Home Decor,South,117.99,2.0,Consumer
 2025-11-21,Sporting Goods,South,130.99,3.0,Corporate
-2025-11-21,Furniture,East,-1100.0,1.0,Consumer
 2025-11-21,Sporting Goods,South,89.99,1.0,Consumer
 2025-11-21,Electronics,South,215.99,1.0,Home Office
 2025-11-21,Clothing,South,90.99,3.0,Consumer
@@ -4105,10 +3986,8 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-22,Office Supplies,East,28.99,6.0,Corporate
 2025-11-22,Electronics,South,679.0,1.0,Corporate
 2025-11-22,Office Supplies,West,13.99,6.0,Consumer
-2025-11-22,Furniture,North,-271.99,1.0,Consumer
 2025-11-22,Clothing,North,49.99,3.0,Home Office
 2025-11-22,Appliances,South,377.99,6.0,Corporate
-2025-11-22,Electronics,West,-220.99,2.0,Consumer
 2025-11-22,Furniture,East,179.99,1.0,Consumer
 2025-11-22,Clothing,East,46.99,1.0,Consumer
 2025-11-22,Home Decor,South,137.0,5.0,Consumer
@@ -4118,7 +3997,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-22,Sporting Goods,West,34.0,3.0,Corporate
 2025-11-22,Clothing,East,39.99,3.0,Consumer
 2025-11-23,Furniture,West,208.99,1.0,Corporate
-2025-11-23,Furniture,South,-757.99,1.0,Consumer
 2025-11-23,Office Supplies,West,4.99,12.0,Consumer
 2025-11-23,Electronics,East,503.99,2.0,Corporate
 2025-11-23,Office Supplies,West,3.0,1.0,Consumer
@@ -4144,7 +4022,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-24,Clothing,South,13.99,6.0,Corporate
 2025-11-24,Toys,South,26.99,3.0,Home Office
 2025-11-24,Office Supplies,South,27.99,18.0,Corporate
-2025-11-24,Home Decor,East,-161.99,1.0,Consumer
 2025-11-24,Office Supplies,East,17.0,1.0,Corporate
 2025-11-24,Electronics,West,375.0,1.0,Home Office
 2025-11-24,Home Decor,North,66.99,2.0,Corporate
@@ -4197,7 +4074,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-26,Clothing,South,11.99,4.0,Corporate
 2025-11-26,Electronics,West,267.0,1.0,Consumer
 2025-11-26,Electronics,West,585.0,3.0,Corporate
-2025-11-26,Home Decor,East,-27.99,1.0,Consumer
 2025-11-26,Clothing,East,22.0,4.0,Consumer
 2025-11-26,Clothing,South,25.99,1.0,Corporate
 2025-11-26,Clothing,West,38.99,1.0,Home Office
@@ -4209,7 +4085,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-27,Clothing,South,73.99,2.0,Corporate
 2025-11-27,Office Supplies,South,42.99,6.0,Corporate
 2025-11-27,Clothing,South,86.99,1.0,Consumer
-2025-11-27,Furniture,West,-160.0,2.0,Corporate
 2025-11-27,Toys,West,10.0,2.0,Corporate
 2025-11-27,Office Supplies,South,6.0,15.0,Corporate
 2025-11-27,Electronics,East,304.99,0.0,Corporate
@@ -4222,7 +4097,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-27,Appliances,North,887.99,1.0,Consumer
 2025-11-27,Electronics,East,80.99,3.0,Consumer
 2025-11-27,Electronics,West,742.99,1.0,Home Office
-2025-11-27,Appliances,South,-796.99,1.0,Consumer
 2025-11-27,Electronics,West,1091.99,3.0,Consumer
 2025-11-27,Electronics,North,694.99,1.0,Consumer
 2025-11-27,Office Supplies,North,10.99,7.0,Consumer
@@ -4241,7 +4115,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-11-28,Electronics,West,240.99,1.0,Corporate
 2025-11-28,Sporting Goods,East,21.99,2.0,Corporate
 2025-11-28,Home Decor,West,9.99,1.0,Consumer
-2025-11-29,Appliances,East,-697.0,2.0,Home Office
 2025-11-29,Sporting Goods,South,271.0,2.0,Corporate
 2025-11-29,Toys,South,38.99,2.0,Consumer
 2025-11-29,Office Supplies,South,36.99,2.0,Corporate
@@ -4282,7 +4155,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-01,Office Supplies,West,14.99,15.0,Consumer
 2025-12-01,Furniture,North,231.0,2.0,Corporate
 2025-12-01,Appliances,West,374.99,3.0,Corporate
-2025-12-01,Sporting Goods,East,-363.99,2.0,Home Office
 2025-12-01,Office Supplies,West,24.0,8.0,Home Office
 2025-12-01,Office Supplies,South,2.99,20.0,Home Office
 2025-12-02,Furniture,South,256.0,1.0,Home Office
@@ -4361,7 +4233,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-06,Clothing,East,75.99,2.0,Consumer
 2025-12-06,Toys,East,59.0,2.0,Consumer
 2025-12-06,Toys,West,47.0,1.0,Consumer
-2025-12-06,Electronics,West,-469.0,2.0,Corporate
 2025-12-06,Electronics,West,283.0,0.0,Consumer
 2025-12-06,Appliances,West,287.99,1.0,Home Office
 2025-12-06,Home Decor,South,32.99,2.0,Consumer
@@ -4435,7 +4306,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-10,Clothing,East,89.0,2.0,Consumer
 2025-12-10,Clothing,South,14.99,2.0,Consumer
 2025-12-10,Clothing,,56.99,2.0,Consumer
-2025-12-10,Furniture,East,-227.99,1.0,Corporate
 2025-12-10,Appliances,West,146.99,3.0,Consumer
 2025-12-10,Appliances,East,251.99,1.0,Consumer
 2025-12-10,Sporting Goods,South,18.99,2.0,Consumer
@@ -4459,7 +4329,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-11,Electronics,East,166.99,3.0,Home Office
 2025-12-12,Clothing,West,15.99,2.0,Consumer
 2025-12-12,Office Supplies,East,10.99,8.0,Consumer
-2025-12-12,Furniture,South,-535.0,1.0,Home Office
 2025-12-12,Appliances,South,284.99,1.0,Consumer
 2025-12-12,Clothing,North,20.99,2.0,Home Office
 2025-12-12,Electronics,North,1168.0,1.0,Consumer
@@ -4482,7 +4351,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-13,Sporting Goods,West,43.99,1.0,Home Office
 2025-12-13,Toys,South,12.99,4.0,Corporate
 2025-12-13,Sporting Goods,West,33.99,1.0,Consumer
-2025-12-13,Furniture,North,-466.99,2.0,Consumer
 2025-12-13,Clothing,South,50.99,4.0,Consumer
 2025-12-13,Sporting Goods,West,52.99,4.0,Corporate
 2025-12-13,Electronics,East,146.99,1.0,Home Office
@@ -4554,7 +4422,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-16,Appliances,North,529.99,1.0,Consumer
 2025-12-16,Electronics,North,59.99,4.0,Corporate
 2025-12-16,Furniture,South,632.99,1.0,Consumer
-2025-12-16,Electronics,South,-1044.99,1.0,Home Office
 2025-12-16,Sporting Goods,East,259.99,1.0,Corporate
 2025-12-16,Electronics,East,739.99,1.0,Consumer
 2025-12-16,Office Supplies,South,4.99,20.0,Home Office
@@ -4572,7 +4439,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-17,Toys,North,8.0,4.0,Corporate
 2025-12-17,Toys,South,14.99,1.0,Consumer
 2025-12-17,Appliances,North,67.99,1.0,Home Office
-2025-12-17,Electronics,West,-205.0,2.0,Consumer
 2025-12-17,Electronics,,177.99,1.0,Home Office
 2025-12-17,Electronics,West,923.99,1.0,Consumer
 2025-12-17,Office Supplies,South,11.99,18.0,Consumer
@@ -4646,7 +4512,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-20,Clothing,West,11.99,2.0,Consumer
 2025-12-20,Electronics,West,279.0,1.0,Consumer
 2025-12-20,Sporting Goods,East,23.99,2.0,Corporate
-2025-12-20,Appliances,South,-416.0,2.0,Consumer
 2025-12-20,Office Supplies,South,3.99,14.0,Corporate
 2025-12-20,Clothing,East,28.0,1.0,Consumer
 2025-12-20,Sporting Goods,South,389.0,2.0,Corporate
@@ -4670,7 +4535,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-21,Toys,West,55.99,3.0,Consumer
 2025-12-21,Sporting Goods,West,367.99,4.0,Consumer
 2025-12-21,Home Decor,South,88.0,5.0,Home Office
-2025-12-21,Clothing,West,-93.99,2.0,Consumer
 2025-12-21,Clothing,South,54.0,4.0,Corporate
 2025-12-22,Toys,East,77.99,3.0,Consumer
 2025-12-22,Home Decor,North,198.99,10.0,Corporate
@@ -4718,7 +4582,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-24,Clothing,South,16.0,5.0,Consumer
 2025-12-24,Clothing,North,13.99,2.0,Consumer
 2025-12-24,Home Decor,South,69.0,1.0,Consumer
-2025-12-24,Sporting Goods,East,-23.99,1.0,Consumer
 2025-12-24,Clothing,North,13.99,8.0,Corporate
 2025-12-24,Appliances,East,70.99,2.0,Corporate
 2025-12-24,Home Decor,West,9.99,1.0,Consumer
@@ -4742,7 +4605,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-25,Office Supplies,West,4.99,3.0,Consumer
 2025-12-25,Sporting Goods,North,45.99,1.0,Corporate
 2025-12-25,Appliances,West,177.0,1.0,Consumer
-2025-12-25,Home Decor,South,-27.99,2.0,Corporate
 2025-12-25,Office Supplies,South,5.99,3.0,Consumer
 2025-12-25,Electronics,North,457.0,1.0,Consumer
 2025-12-25,Clothing,North,38.99,2.0,Consumer
@@ -4754,7 +4616,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-25,Appliances,South,736.99,2.0,Consumer
 2025-12-25,Appliances,East,787.99,1.0,Consumer
 2025-12-25,Office Supplies,North,6.99,28.0,Corporate
-2025-12-26,Office Supplies,North,-7.0,1.0,Corporate
 2025-12-26,Home Decor,,128.99,1.0,Consumer
 2025-12-26,Home Decor,North,10.0,1.0,Home Office
 2025-12-26,Sporting Goods,North,206.0,1.0,Consumer
@@ -4769,7 +4630,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-26,Clothing,West,13.99,2.0,Corporate
 2025-12-26,Electronics,East,1358.99,1.0,Consumer
 2025-12-26,Home Decor,North,152.0,1.0,Home Office
-2025-12-26,Furniture,North,-87.99,1.0,Corporate
 2025-12-26,Electronics,East,206.99,1.0,Consumer
 2025-12-26,Furniture,West,127.99,1.0,Consumer
 2025-12-26,Electronics,West,877.99,1.0,Corporate
@@ -4785,7 +4645,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-27,Office Supplies,South,9.0,11.0,Home Office
 2025-12-27,Appliances,South,733.99,1.0,Consumer
 2025-12-27,Office Supplies,South,10.99,2.0,Consumer
-2025-12-27,Home Decor,North,-10.0,1.0,Consumer
 2025-12-27,Toys,North,57.0,1.0,Home Office
 2025-12-27,Clothing,South,37.99,1.0,Consumer
 2025-12-27,Appliances,South,418.99,1.0,Consumer
@@ -4820,7 +4679,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-29,Sporting Goods,South,30.99,1.0,Corporate
 2025-12-29,Toys,South,12.99,1.0,Consumer
 2025-12-29,Sporting Goods,South,186.99,1.0,Consumer
-2025-12-29,Office Supplies,North,-3.99,1.0,Consumer
 2025-12-29,Furniture,North,495.99,2.0,Corporate
 2025-12-29,Sporting Goods,North,62.99,4.0,Corporate
 2025-12-29,Home Decor,West,225.99,2.0,Consumer
@@ -4839,7 +4697,6 @@ order_date,product_category,region,unit_price,quantity_sold,customer_segment
 2025-12-30,Appliances,North,339.0,3.0,Consumer
 2025-12-30,Toys,West,63.99,6.0,Consumer
 2025-12-30,Electronics,South,220.99,1.0,Home Office
-2025-12-30,Home Decor,South,-25.99,1.0,Corporate
 2025-12-30,Clothing,East,11.99,1.0,Consumer
 2025-12-30,Appliances,West,71.99,1.0,Consumer
 2025-12-30,Home Decor,South,132.99,15.0,Corporate
