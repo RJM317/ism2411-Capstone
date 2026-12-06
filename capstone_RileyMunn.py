@@ -66,6 +66,12 @@ df["unit_price"] = df["unit_price"].str.replace("$", "", regex=False)
 df["unit_price"] = df["unit_price"].str.replace(",", "", regex=False)
 df["unit_price"] = pd.to_numeric(df["unit_price"], errors="coerce")
 
+# Save returns for Question 4
+returns_df = df[df["unit_price"] < 0].copy()
+
+# Remove returns from the main sales dataset
+df = df[df["unit_price"] >= 0]
+
 # Remove impossible quantity values
 df = df[df["quantity_sold"] != 9999]
 
