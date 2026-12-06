@@ -102,4 +102,13 @@ print("Cleaning complete.")
 print(df.shape)
 print(df.isnull().sum())
 
+# Derived columns
 df["revenue"] = df["unit_price"] * df["quantity_sold"]
+df["month"] = df["order_date"].dt.month
+df["quarter"] = df["order_date"].dt.quarter
+
+# Descriptive summary
+print("\nDescriptive stats (clean):")
+print(df.describe())
+print("\nRevenue by region:")
+print(df.groupby("region")["revenue"].sum().sort_values(ascending=False))
