@@ -134,3 +134,6 @@ plt.savefig(
 )
 
 plt.show()
+
+# Finding: Revenue seemed to increase as the year progressed, November generated the most revenue at $214,346.35, January the lowest at $122,282.72.
+# Sales were strongest during the Holiday season and were weakest during the beginning of the year.
