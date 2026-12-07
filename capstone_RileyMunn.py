@@ -137,3 +137,49 @@ plt.show()
 
 # Finding: Revenue seemed to increase as the year progressed, November generated the most revenue at $214,346.35, January the lowest at $122,282.72.
 # Sales were strongest during the Holiday season and were weakest during the beginning of the year.
+
+# Business Question 2
+# Are a few large purchases responsible for a big share of the total revenue?
+# Analysis code: 
+threshold = df["revenue"].quantile(0.90)
+
+top_orders = df[df["revenue"] >= threshold]
+
+top_revenue = top_orders["revenue"].sum()
+total_revenue = df["revenue"].sum()
+
+revenue_share = (top_revenue / total_revenue) * 100
+
+print("\nQuestion 2 Results:")
+print(f"Top 10% Revenue Share: {revenue_share:.2f}%")
+
+# Chart code: 
+plt.figure(figsize=(6, 6))
+
+share_data = [
+    top_revenue,
+    total_revenue - top_revenue
+]
+
+labels = [
+    "Top 10% Orders",
+    "Other Orders"
+]
+
+plt.pie(
+    share_data,
+    labels=labels,
+    autopct="%1.1f%%"
+)
+
+plt.title("Share of Revenue from Top 10% of Orders")
+
+plt.savefig(
+    "charts/revenue_concentration.png",
+    dpi=150,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+# Finding: 
