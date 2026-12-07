@@ -182,4 +182,5 @@ plt.savefig(
 
 plt.show()
 
-# Finding: 
+# Finding: The top 10% of orders generated 50.45% of total revenue, while the other 90% only generated 49.55%
+# Shows that a relativley small number of large purchases contribute a disproportionate share of the overall sales revenue.
