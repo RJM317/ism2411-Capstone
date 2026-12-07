@@ -205,26 +205,24 @@ print("\nQuestion 3 Results:")
 print(comparison.sort_values("Revenue", ascending=False))
 
 # Chart code:
-comparison.sort_values(
-    "Revenue",
-    ascending=False
-).plot(
-    kind="bar",
-    figsize=(10, 5)
-)
-
-plt.title("Revenue and Quantity Sold by Product Category")
+plt.figure(figsize=(10, 5))
+ 
+category_revenue.sort_values(
+ascending=False
+).plot(kind="bar")
+ 
+plt.title("Revenue by Product Category")
 plt.xlabel("Product Category")
-plt.ylabel("Value")
-
+plt.ylabel("Revenue ($)")
+ 
 plt.tight_layout()
-
+ 
 plt.savefig(
-    "charts/category_revenue_quantity.png",
-    dpi=150,
-    bbox_inches="tight"
+"charts/revenue_by_category.png",
+dpi=150,
+bbox_inches="tight"
 )
-
+ 
 plt.show()
 
 # Finding:
