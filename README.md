@@ -1,5 +1,5 @@
 ISM2411 Capstone – Retail Store Sales Analysis
-Video Link [![Capstone video](https://img.youtube.com/vi/0lvyUJ_Hswg/0.jpg)](https://www.youtube.com/watch?v=0lvyUJ_Hswg)
+Video Link [![Capstone video](https://img.youtube.com/vi/0LvyUJ_Hwsg/0.jpg)](https://www.youtube.com/watch?v=0LvyUJ_Hwsg)
 
 How to Run
 Install required packages:
