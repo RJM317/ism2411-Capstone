@@ -184,3 +184,47 @@ plt.show()
 
 # Finding: The top 10% of orders generated 50.45% of total revenue, while the other 90% only generated 49.55%
 # Shows that a relativley small number of large purchases contribute a disproportionate share of the overall sales revenue.
+
+# Business Question 3
+# Are the more frequently purchased categories also the most profitable?
+# Analysis code: 
+category_frequency = df.groupby(
+    "product_category"
+)["quantity_sold"].sum()
+
+category_revenue = df.groupby(
+    "product_category"
+)["revenue"].sum()
+
+comparison = pd.DataFrame({
+    "Quantity Sold": category_frequency,
+    "Revenue": category_revenue
+})
+
+print("\nQuestion 3 Results:")
+print(comparison.sort_values("Revenue", ascending=False))
+
+# Chart code:
+comparison.sort_values(
+    "Revenue",
+    ascending=False
+).plot(
+    kind="bar",
+    figsize=(10, 5)
+)
+
+plt.title("Revenue and Quantity Sold by Product Category")
+plt.xlabel("Product Category")
+plt.ylabel("Value")
+
+plt.tight_layout()
+
+plt.savefig(
+    "charts/category_revenue_quantity.png",
+    dpi=150,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+# Finding:
