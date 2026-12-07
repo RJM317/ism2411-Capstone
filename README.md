@@ -20,4 +20,4 @@ data/clean_data.csv
 charts/
 
 AI Disclosure
-Microsoft Copilot was used for assistance with Python syntax, debugging, and Git/GitHub troubleshooting. All analysis, findings, business questions, and written conclusions were completed by me.
+Microsoft Copilot was used for assistance with Python syntax, debugging, and GitHub troubleshooting. All analysis, findings, business questions, and written conclusions were completed by me.
