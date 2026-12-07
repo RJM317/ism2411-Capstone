@@ -206,23 +206,23 @@ print(comparison.sort_values("Revenue", ascending=False))
 
 # Chart code:
 plt.figure(figsize=(10, 5))
- 
+
 category_revenue.sort_values(
 ascending=False
 ).plot(kind="bar")
- 
+
 plt.title("Revenue by Product Category")
 plt.xlabel("Product Category")
 plt.ylabel("Revenue ($)")
- 
+
 plt.tight_layout()
- 
+
 plt.savefig(
 "charts/revenue_by_category.png",
 dpi=150,
 bbox_inches="tight"
 )
- 
+
 plt.show()
 
 # Finding:
