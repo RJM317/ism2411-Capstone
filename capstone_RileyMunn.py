@@ -263,4 +263,5 @@ plt.savefig(
 
 plt.show()
 
-# Finding: 
+# Finding: Returns are not spread evenly across different categories. Furniture ha dthe highest amount at 50 returns, while the next highest (office supplies) only had 17.
+# Returns were heavily concentrated in one category.
