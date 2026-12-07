@@ -227,3 +227,40 @@ plt.show()
 
 # Finding: The most frequently purchased category was office supplies with 6800 units, but Electronics made the most revenue at $814,954.27.
 # ANswers my question in which the answer is no, most purchased items arent the most profitable.
+
+# Business Question 4
+# Are returned products spread evenly across categories, or are they concentrated in a few specific areas?
+# Analysis code: 
+returns_by_category = returns_df.groupby(
+    "product_category"
+).size()
+
+print("\nQuestion 4 Results:")
+print(
+    returns_by_category.sort_values(
+        ascending=False
+    )
+)
+
+# Chart code:
+plt.figure(figsize=(10,5))
+
+returns_by_category.sort_values(
+    ascending=False
+).plot(kind="bar")
+
+plt.title("Returns by Product Category")
+plt.xlabel("Product Category")
+plt.ylabel("Number of Returns")
+
+plt.tight_layout()
+
+plt.savefig(
+    "charts/returns_by_category.png",
+    dpi=150,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+# Finding: 
