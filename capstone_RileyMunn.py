@@ -225,4 +225,5 @@ bbox_inches="tight"
 
 plt.show()
 
-# Finding:
+# Finding: The most frequently purchased category was office supplies with 6800 units, but Electronics made the most revenue at $814,954.27.
+# ANswers my question in which the answer is no, most purchased items arent the most profitable.
