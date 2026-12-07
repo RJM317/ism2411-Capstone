@@ -74,6 +74,20 @@ df["unit_price"] = pd.to_numeric(df["unit_price"], errors="coerce")
 # Save returns for Question 4 - one of my business questions focuses on product returns
 returns_df = df[df["unit_price"] < 0].copy()
 
+returns_df["product_category"] = (
+    returns_df["product_category"]
+    .str.strip()
+    .str.title()
+)
+
+returns_df["product_category"] = (
+    returns_df["product_category"]
+    .replace({
+        "Electronix": "Electronics",
+        "Furnitu Re": "Furniture"
+    })
+)
+
 # Remove returns from the main sales dataset - done so my revenue analysis reflects completed sales and not refunded transactions.
 df = df[df["unit_price"] >= 0]
 
